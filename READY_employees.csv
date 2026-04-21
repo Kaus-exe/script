@@ -1,0 +1,31 @@
+﻿id,full_name,department,position,city,age,salary,experience_years,gender,is_manager
+1,Arman Seitkali,IT,Developer,Almaty,28.0,450000.0,4,M,False
+2,Dana Bekova,HR,HR Manager,Astana,35.0,380000.0,10,F,True
+3,Nurlan Ospanov,IT,DevOps,Almaty,31.0,500000.0,6,M,False
+4,Aizat Mamytova,Finance,Accountant,Shymkent,27.0,Нет данных,2,F,False
+5,Temirlan Karimov,IT,Developer,Almaty,26.0,420000.0,3,M,False
+6,Zhanar Nurlanovna,Marketing,SMM Specialist,Astana,24.0,290000.0,1,F,False
+7,Marat Dzhaksybekov,IT,Team Lead,Almaty,34.0,650000.0,9,M,True
+8,Saltanat Akhanova,HR,Recruiter,Karaganda,29.0,320000.0,5,F,False
+9,Damir Suleimanov,Finance,CFO,Astana,45.0,900000.0,20,M,True
+10,Madina Bekzhanova,Marketing,Marketing Director,Almaty,40.0,750000.0,15,F,True
+11,Askar Nurbekov,IT,QA Engineer,Almaty,27.0,380000.0,3,M,False
+12,Gulnara Yusupova,Finance,Accountant,Shymkent,32.0,350000.0,7,F,False
+13,Ruslan Serikbayev,IT,Developer,Astana,Нет данных,460000.0,5,M,False
+14,Anar Kasymova,Marketing,Content Manager,Almaty,26.0,270000.0,2,F,False
+15,Berik Akhmetov,HR,HR Director,Astana,42.0,680000.0,18,M,True
+16,Dana Bekova,HR,HR Manager,Astana,35.0,380000.0,10,F,True
+17,Nazgul Bisengalieva,IT,Developer,Karaganda,25.0,400000.0,2,F,False
+18,Yerlan Sadykov,Finance,Analyst,Almaty,30.0,410000.0,6,M,False
+19,Aliya Sultanova,Marketing,Brand Manager,Astana,33.0,Нет данных,8,F,False
+20,Dias Zhansekov,IT,System Admin,Almaty,29.0,430000.0,5,M,False
+21,Maral Dossova,HR,Recruiter,Shymkent,27.0,300000.0,3,F,False
+22,Timur Nurmagambetov,Finance,Accountant,Astana,Нет данных,360000.0,4,M,False
+23,Kamila Akhanova,IT,Developer,Almaty,24.0,390000.0,1,F,False
+24,Askar Nurbekov,IT,QA Engineer,Almaty,27.0,380000.0,3,M,False
+25,Ainur Bekova,Marketing,SMM Specialist,Karaganda,23.0,260000.0,1,F,False
+26,Saken Baimagambetov,IT,Team Lead,Astana,36.0,620000.0,11,M,True
+27,Zarina Urazova,Finance,CFO,Almaty,48.0,950000.0,22,F,True
+28,Meiram Karimov,HR,Recruiter,Astana,26.0,310000.0,2,M,False
+29,Togzhan Nurbekova,IT,Developer,Shymkent,28.0,440000.0,4,F,False
+30,Bolat Seilov,Marketing,Marketing Director,Almaty,Нет данных,800000.0,17,M,True
